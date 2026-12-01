@@ -248,3 +248,8 @@
 - IFX.DE: TARGET after 1 session(s); stated P(win) 42.9%, move -0.74%
 - BAYN.DE: TARGET after 1 session(s); stated P(win) 35.8%, move 3.11%
 - Running record: 142 resolved | stated 35.7% vs actual 42.3% | Brier 0.2534 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-01 - 2 probe(s) resolved
+- SIE.DE: TARGET after 2 session(s); stated P(win) 40.3%, move 0.56%
+- IFX.DE: TARGET after 1 session(s); stated P(win) 42.5%, move 1.52%
+- Running record: 144 resolved | stated 35.8% vs actual 43.1% | Brier 0.2547 | Under-confident: outcomes beat the stated odds.

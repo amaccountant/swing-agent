@@ -67,17 +67,6 @@
       "would_trade": false
     },
     {
-      "signal_bar": "2026-11-25",
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "engine": "v4.1",
-      "p_win": 0.4027,
-      "target": 254.32,
-      "stop": 236.37,
-      "shares": 2,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-11-26",
       "ticker": "MUV2.DE",
       "name": "Munich Re",
@@ -86,17 +75,6 @@
       "target": 603.97,
       "stop": 579.83,
       "shares": 1,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-11-26",
-      "ticker": "IFX.DE",
-      "name": "Infineon",
-      "engine": "v4.1",
-      "p_win": 0.4253,
-      "target": 44.66,
-      "stop": 39.36,
-      "shares": 7,
       "would_trade": false
     },
     {
@@ -163,6 +141,50 @@
       "target": 261.49,
       "stop": 243.96,
       "shares": 2,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-11-30",
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "engine": "v4.1",
+      "p_win": 0.3266,
+      "target": 597.74,
+      "stop": 574.29,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-11-30",
+      "ticker": "CBK.DE",
+      "name": "Commerzbank",
+      "engine": "v4.1",
+      "p_win": 0.3561,
+      "target": 33.51,
+      "stop": 30.97,
+      "shares": 19,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-11-30",
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "engine": "v4.1",
+      "p_win": 0.3399,
+      "target": 477.56,
+      "stop": 460.31,
+      "shares": 2,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-11-30",
+      "ticker": "IFX.DE",
+      "name": "Infineon",
+      "engine": "v4.1",
+      "p_win": 0.4078,
+      "target": 46.83,
+      "stop": 41.59,
+      "shares": 7,
       "would_trade": false
     }
   ]
