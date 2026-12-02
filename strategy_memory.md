@@ -253,3 +253,11 @@
 - SIE.DE: TARGET after 2 session(s); stated P(win) 40.3%, move 0.56%
 - IFX.DE: TARGET after 1 session(s); stated P(win) 42.5%, move 1.52%
 - Running record: 144 resolved | stated 35.8% vs actual 43.1% | Brier 0.2547 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-02 - 5 probe(s) resolved
+- MUV2.DE: EXPIRED after 5 session(s); stated P(win) 37.3%, move 0.38%
+- MUV2.DE: EXPIRED after 5 session(s); stated P(win) 36.0%, move -0.07%
+- IFX.DE: EXPIRED after 5 session(s); stated P(win) 42.7%, move 6.63%
+- SIE.DE: EXPIRED after 5 session(s); stated P(win) 39.7%, move 1.79%
+- ALV.DE: TARGET after 4 session(s); stated P(win) 36.1%, move 1.73%
+- Running record: 149 resolved | stated 35.9% vs actual 42.3% | Brier 0.253 | Under-confident: outcomes beat the stated odds.
