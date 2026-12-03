@@ -261,3 +261,19 @@
 - SIE.DE: EXPIRED after 5 session(s); stated P(win) 39.7%, move 1.79%
 - ALV.DE: TARGET after 4 session(s); stated P(win) 36.1%, move 1.73%
 - Running record: 149 resolved | stated 35.9% vs actual 42.3% | Brier 0.253 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-03 - 13 probe(s) resolved
+- MUV2.DE: EXPIRED after 5 session(s); stated P(win) 34.8%, move 0.58%
+- MUV2.DE: STOP after 4 session(s); stated P(win) 33.4%, move -0.88%
+- SIE.DE: TARGET after 4 session(s); stated P(win) 39.6%, move 1.15%
+- BAYN.DE: EXPIRED after 5 session(s); stated P(win) 36.5%, move 4.12%
+- MUV2.DE: STOP after 4 session(s); stated P(win) 33.2%, move -1.41%
+- IFX.DE: TARGET after 3 session(s); stated P(win) 42.2%, move 1.31%
+- SIE.DE: TARGET after 3 session(s); stated P(win) 39.3%, move 2.95%
+- MUV2.DE: STOP after 3 session(s); stated P(win) 32.7%, move -2.13%
+- IFX.DE: TARGET after 3 session(s); stated P(win) 40.8%, move 4.82%
+- MUV2.DE: STOP after 1 session(s); stated P(win) 32.3%, move -1.27%
+- CBK.DE: STOP after 1 session(s); stated P(win) 35.9%, move -3.32%
+- ALV.DE: STOP after 1 session(s); stated P(win) 32.7%, move -1.23%
+- SIE.DE: TARGET after 1 session(s); stated P(win) 37.1%, move 2.31%
+- Running record: 162 resolved | stated 35.9% vs actual 42.0% | Brier 0.2496 | Under-confident: outcomes beat the stated odds.
