@@ -32,6 +32,50 @@
       "stop": 460.31,
       "shares": 2,
       "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-03",
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "engine": "v4.1",
+      "p_win": 0.3458,
+      "target": 583.96,
+      "stop": 560.93,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-03",
+      "ticker": "CBK.DE",
+      "name": "Commerzbank",
+      "engine": "v4.1",
+      "p_win": 0.359,
+      "target": 33.45,
+      "stop": 30.89,
+      "shares": 18,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-03",
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "engine": "v4.1",
+      "p_win": 0.3337,
+      "target": 474.89,
+      "stop": 457.73,
+      "shares": 2,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-03",
+      "ticker": "SIE.DE",
+      "name": "Siemens",
+      "engine": "v4.1",
+      "p_win": 0.374,
+      "target": 278.67,
+      "stop": 261.51,
+      "shares": 2,
+      "would_trade": false
     }
   ]
 }
