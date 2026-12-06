@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29 14:52 CET",
+  "generated": "2026-12-06 15:03 CET",
   "version": "v2",
   "config": {
     "lookback": "2y",
@@ -15,9 +15,9 @@
   },
   "markets": {
     "DE": {
-      "benchmark_pct": 26.54,
-      "benchmark_test_pct": 6.58,
-      "split_date": "2026-04-28",
+      "benchmark_pct": 23.99,
+      "benchmark_test_pct": 4.09,
+      "split_date": "2026-05-06",
       "strategies": {
         "baseline": {
           "trades_n": 25,
@@ -25,142 +25,118 @@
           "cur": "EUR",
           "equity": [
             {
-              "d": "2025-03-03",
-              "v": 203.5
-            },
-            {
-              "d": "2025-03-05",
-              "v": 199.22
-            },
-            {
               "d": "2025-03-07",
-              "v": 193.11
+              "v": 194.75
             },
             {
               "d": "2025-03-11",
-              "v": 187.18
+              "v": 188.82
             },
             {
               "d": "2025-03-14",
-              "v": 182.48
+              "v": 184.12
             },
             {
               "d": "2025-03-24",
-              "v": 181.19
+              "v": 182.83
             },
             {
               "d": "2025-04-01",
-              "v": 180.53
+              "v": 182.17
             },
             {
               "d": "2025-04-04",
-              "v": 175.49
+              "v": 177.13
             },
             {
               "d": "2025-04-14",
-              "v": 183.91
+              "v": 185.55
             },
             {
               "d": "2025-04-29",
-              "v": 185.15
+              "v": 186.79
             },
             {
               "d": "2025-05-02",
-              "v": 182.81
+              "v": 184.46
             },
             {
               "d": "2025-05-08",
-              "v": 177.41
+              "v": 179.05
             },
             {
               "d": "2025-05-12",
-              "v": 172.02
+              "v": 173.66
             },
             {
               "d": "2025-05-20",
-              "v": 170.82
+              "v": 172.46
             },
             {
               "d": "2025-05-23",
-              "v": 165.97
+              "v": 167.61
             },
             {
               "d": "2025-05-27",
-              "v": 161.45
+              "v": 163.09
             },
             {
               "d": "2025-06-04",
-              "v": 159.84
+              "v": 161.48
             },
             {
               "d": "2025-06-10",
-              "v": 154.45
+              "v": 156.09
             },
             {
               "d": "2025-06-18",
-              "v": 156.73
+              "v": 158.37
             },
             {
               "d": "2025-06-24",
-              "v": 152.71
+              "v": 154.35
             },
             {
               "d": "2025-06-27",
-              "v": 147.84
+              "v": 149.48
             },
             {
               "d": "2025-07-04",
-              "v": 143.62
+              "v": 145.26
             },
             {
               "d": "2025-07-14",
-              "v": 142.71
+              "v": 144.35
             },
             {
               "d": "2025-07-22",
-              "v": 140.48
+              "v": 144.54
+            },
+            {
+              "d": "2025-07-24",
+              "v": 142.2
             },
             {
               "d": "2025-08-01",
-              "v": 136.07
+              "v": 137.79
+            },
+            {
+              "d": "2025-10-28",
+              "v": 135.07
             }
           ],
           "trades": [
             {
-              "t": "DTE.DE",
-              "in": "2025-02-27",
-              "out": "2025-03-03",
-              "why": "target",
-              "sh": 5,
-              "entry": 33.87,
-              "exit": 34.97,
-              "pnl": 3.5,
-              "ret_pct": 2.07,
-              "days": 3
-            },
-            {
-              "t": "DTE.DE",
-              "in": "2025-03-05",
-              "out": "2025-03-05",
-              "why": "stop",
-              "sh": 5,
-              "entry": 34.88,
-              "exit": 34.43,
-              "pnl": -4.28,
-              "ret_pct": -2.45,
-              "days": 1
-            },
-            {
-              "t": "MBG.DE",
-              "in": "2025-03-07",
+              "t": "FRE.DE",
+              "in": "2025-03-06",
               "out": "2025-03-07",
               "why": "stop",
-              "sh": 3,
-              "entry": 61.63,
-              "exit": 60.26,
-              "pnl": -6.12,
-              "ret_pct": -3.31,
-              "days": 1
+              "sh": 4,
+              "entry": 40.37,
+              "exit": 39.56,
+              "pnl": -5.25,
+              "ret_pct": -3.25,
+              "days": 2
             },
             {
               "t": "LHA.DE",
@@ -403,16 +379,28 @@
               "days": 5
             },
             {
-              "t": "HEN3.DE",
+              "t": "LHA.DE",
               "in": "2025-07-16",
               "out": "2025-07-22",
               "why": "time",
-              "sh": 2,
-              "entry": 68.37,
-              "exit": 68.25,
-              "pnl": -2.23,
-              "ret_pct": -1.63,
+              "sh": 19,
+              "entry": 7.35,
+              "exit": 7.47,
+              "pnl": 0.19,
+              "ret_pct": 0.13,
               "days": 5
+            },
+            {
+              "t": "IFX.DE",
+              "in": "2025-07-24",
+              "out": "2025-07-24",
+              "why": "stop",
+              "sh": 4,
+              "entry": 35.03,
+              "exit": 34.95,
+              "pnl": -2.34,
+              "ret_pct": -1.67,
+              "days": 1
             },
             {
               "t": "HEN3.DE",
@@ -425,200 +413,180 @@
               "pnl": -4.41,
               "ret_pct": -3.23,
               "days": 4
+            },
+            {
+              "t": "EVK.DE",
+              "in": "2025-10-22",
+              "out": "2025-10-28",
+              "why": "time",
+              "sh": 9,
+              "entry": 14.86,
+              "exit": 14.79,
+              "pnl": -2.72,
+              "ret_pct": -2.03,
+              "days": 5
             }
           ],
           "win_rate": 16.0,
-          "avg_win_pct": 2.43,
-          "avg_loss_pct": -2.45,
-          "profit_factor": 0.19,
-          "expectancy_pct": -1.67,
-          "total_return_pct": -31.96,
-          "final_equity": 136.07,
-          "max_dd_pct": 33.14,
-          "sharpe": -5.82,
-          "avg_hold_days": 3.0,
-          "trades_per_year": 58.9,
+          "avg_win_pct": 1.95,
+          "avg_loss_pct": -2.43,
+          "profit_factor": 0.16,
+          "expectancy_pct": -1.73,
+          "total_return_pct": -32.46,
+          "final_equity": 135.07,
+          "max_dd_pct": 32.47,
+          "sharpe": -5.11,
+          "avg_hold_days": 3.12,
+          "trades_per_year": 38.7,
           "diag": {
             "blocked_regime": 449,
-            "skipped_size": 1133,
-            "skipped_cost": 3372
+            "skipped_size": 1120,
+            "skipped_cost": 3326
           },
           "train_summary": {
             "trades_n": 25,
             "win_rate": 16.0,
-            "total_return_pct": -31.96,
-            "profit_factor": 0.19,
-            "sharpe": -5.82,
-            "max_dd_pct": 33.14,
-            "expectancy_pct": -1.67
+            "total_return_pct": -32.46,
+            "profit_factor": 0.16,
+            "sharpe": -5.11,
+            "max_dd_pct": 32.47,
+            "expectancy_pct": -1.73
           },
           "test_summary": {
-            "trades_n": 33,
-            "win_rate": 36.4,
-            "total_return_pct": -26.64,
+            "trades_n": 31,
+            "win_rate": 35.5,
+            "total_return_pct": -26.14,
             "profit_factor": 0.41,
-            "sharpe": -2.83,
-            "max_dd_pct": 27.01,
-            "expectancy_pct": -1.09
+            "sharpe": -2.76,
+            "max_dd_pct": 26.14,
+            "expectancy_pct": -1.1
           }
         },
         "momentum": {
-          "trades_n": 29,
+          "trades_n": 27,
           "start_equity": 200.0,
           "cur": "EUR",
           "equity": [
             {
-              "d": "2025-02-27",
-              "v": 194.35
-            },
-            {
-              "d": "2025-03-05",
-              "v": 202.71
-            },
-            {
-              "d": "2025-03-10",
-              "v": 196.79
+              "d": "2025-03-07",
+              "v": 194.75
             },
             {
               "d": "2025-03-25",
-              "v": 196.04
+              "v": 193.99
             },
             {
               "d": "2025-03-27",
-              "v": 192.09
+              "v": 190.04
             },
             {
               "d": "2025-03-31",
-              "v": 186.81
+              "v": 184.77
             },
             {
               "d": "2025-04-03",
-              "v": 180.96
+              "v": 178.92
             },
             {
               "d": "2025-04-14",
-              "v": 189.38
+              "v": 187.34
             },
             {
               "d": "2025-05-06",
-              "v": 193.41
+              "v": 191.36
             },
             {
               "d": "2025-05-12",
-              "v": 187.75
+              "v": 185.7
             },
             {
               "d": "2025-05-22",
-              "v": 195.32
+              "v": 193.28
             },
             {
               "d": "2025-05-29",
-              "v": 189.28
+              "v": 188.38
             },
             {
               "d": "2025-06-03",
-              "v": 184.18
+              "v": 183.27
             },
             {
               "d": "2025-06-11",
-              "v": 186.11
+              "v": 185.21
             },
             {
               "d": "2025-06-13",
-              "v": 183.48
+              "v": 182.57
             },
             {
               "d": "2025-06-18",
-              "v": 178.09
+              "v": 177.19
             },
             {
               "d": "2025-06-27",
-              "v": 178.56
+              "v": 177.65
             },
             {
               "d": "2025-07-01",
-              "v": 173.48
+              "v": 173.01
             },
             {
               "d": "2025-07-08",
-              "v": 168.21
+              "v": 167.75
             },
             {
               "d": "2025-07-10",
-              "v": 162.98
+              "v": 162.51
             },
             {
               "d": "2025-07-16",
-              "v": 157.92
+              "v": 157.45
             },
             {
               "d": "2025-07-24",
-              "v": 159.1
+              "v": 158.63
             },
             {
               "d": "2025-07-31",
-              "v": 154.17
+              "v": 153.7
             },
             {
               "d": "2025-08-08",
-              "v": 149.17
+              "v": 148.71
             },
             {
               "d": "2025-08-18",
-              "v": 151.09
+              "v": 150.62
             },
             {
               "d": "2025-08-20",
-              "v": 146.64
+              "v": 146.18
             },
             {
               "d": "2025-08-28",
-              "v": 143.86
+              "v": 143.39
             },
             {
               "d": "2025-09-30",
-              "v": 138.93
+              "v": 138.46
             },
             {
-              "d": "2025-11-04",
-              "v": 134.58
+              "d": "2025-11-07",
+              "v": 134.68
             }
           ],
           "trades": [
             {
-              "t": "LXS.DE",
-              "in": "2025-02-27",
-              "out": "2025-02-27",
+              "t": "FRE.DE",
+              "in": "2025-03-06",
+              "out": "2025-03-07",
               "why": "stop",
-              "sh": 6,
-              "entry": 29.79,
-              "exit": 29.18,
-              "pnl": -5.65,
-              "ret_pct": -3.16,
-              "days": 1
-            },
-            {
-              "t": "BAS.DE",
-              "in": "2025-03-03",
-              "out": "2025-03-05",
-              "why": "target",
-              "sh": 3,
-              "entry": 48.68,
-              "exit": 52.14,
-              "pnl": 8.36,
-              "ret_pct": 5.72,
-              "days": 3
-            },
-            {
-              "t": "DBK.DE",
-              "in": "2025-03-07",
-              "out": "2025-03-10",
-              "why": "stop",
-              "sh": 9,
-              "entry": 22.02,
-              "exit": 21.59,
-              "pnl": -5.92,
-              "ret_pct": -2.99,
+              "sh": 4,
+              "entry": 40.37,
+              "exit": 39.56,
+              "pnl": -5.25,
+              "ret_pct": -3.25,
               "days": 2
             },
             {
@@ -718,15 +686,15 @@
               "days": 5
             },
             {
-              "t": "EOAN.DE",
+              "t": "FRE.DE",
               "in": "2025-05-26",
               "out": "2025-05-29",
               "why": "stop",
-              "sh": 9,
-              "entry": 15.73,
-              "exit": 15.28,
-              "pnl": -6.04,
-              "ret_pct": -4.27,
+              "sh": 4,
+              "entry": 42.97,
+              "exit": 42.25,
+              "pnl": -4.9,
+              "ret_pct": -2.85,
               "days": 4
             },
             {
@@ -794,11 +762,11 @@
               "in": "2025-07-01",
               "out": "2025-07-01",
               "why": "stop",
-              "sh": 7,
+              "sh": 6,
               "entry": 24.94,
               "exit": 24.5,
-              "pnl": -5.08,
-              "ret_pct": -2.91,
+              "pnl": -4.64,
+              "ret_pct": -3.1,
               "days": 1
             },
             {
@@ -922,42 +890,42 @@
               "days": 1
             },
             {
-              "t": "LHA.DE",
-              "in": "2025-11-04",
-              "out": "2025-11-04",
+              "t": "IFX.DE",
+              "in": "2025-11-05",
+              "out": "2025-11-07",
               "why": "stop",
-              "sh": 17,
-              "entry": 7.95,
-              "exit": 7.81,
-              "pnl": -4.35,
-              "ret_pct": -3.22,
-              "days": 1
+              "sh": 4,
+              "entry": 33.63,
+              "exit": 33.18,
+              "pnl": -3.78,
+              "ret_pct": -2.81,
+              "days": 3
             }
           ],
-          "win_rate": 27.6,
-          "avg_win_pct": 2.72,
-          "avg_loss_pct": -2.99,
-          "profit_factor": 0.34,
-          "expectancy_pct": -1.41,
-          "total_return_pct": -32.71,
-          "final_equity": 134.58,
-          "max_dd_pct": 33.61,
-          "sharpe": -3.42,
-          "avg_hold_days": 2.83,
-          "trades_per_year": 42.4,
+          "win_rate": 25.9,
+          "avg_win_pct": 2.3,
+          "avg_loss_pct": -2.91,
+          "profit_factor": 0.28,
+          "expectancy_pct": -1.56,
+          "total_return_pct": -32.66,
+          "final_equity": 134.68,
+          "max_dd_pct": 32.66,
+          "sharpe": -3.88,
+          "avg_hold_days": 2.96,
+          "trades_per_year": 40.1,
           "diag": {
             "blocked_regime": 187,
-            "skipped_size": 524,
-            "skipped_cost": 1661
+            "skipped_size": 540,
+            "skipped_cost": 1695
           },
           "train_summary": {
-            "trades_n": 29,
-            "win_rate": 27.6,
-            "total_return_pct": -32.71,
-            "profit_factor": 0.34,
-            "sharpe": -3.42,
-            "max_dd_pct": 33.61,
-            "expectancy_pct": -1.41
+            "trades_n": 27,
+            "win_rate": 25.9,
+            "total_return_pct": -32.66,
+            "profit_factor": 0.28,
+            "sharpe": -3.88,
+            "max_dd_pct": 32.66,
+            "expectancy_pct": -1.56
           },
           "test_summary": {
             "trades_n": 27,
@@ -970,104 +938,84 @@
           }
         },
         "meanrev": {
-          "trades_n": 17,
+          "trades_n": 18,
           "start_equity": 200.0,
           "cur": "EUR",
           "equity": [
             {
-              "d": "2025-02-27",
-              "v": 196.56
-            },
-            {
-              "d": "2025-03-04",
-              "v": 192.47
-            },
-            {
               "d": "2025-03-26",
-              "v": 186.98
+              "v": 194.5
             },
             {
               "d": "2025-03-31",
-              "v": 179.89
+              "v": 187.17
             },
             {
               "d": "2025-04-03",
-              "v": 175.24
+              "v": 182.18
             },
             {
               "d": "2025-04-09",
-              "v": 170.48
+              "v": 177.42
             },
             {
               "d": "2025-05-20",
-              "v": 174.13
+              "v": 181.07
             },
             {
               "d": "2025-05-23",
-              "v": 169.75
+              "v": 176.69
             },
             {
               "d": "2025-06-11",
-              "v": 164.24
+              "v": 178.69
             },
             {
               "d": "2025-06-16",
-              "v": 159.75
+              "v": 173.94
+            },
+            {
+              "d": "2025-06-19",
+              "v": 170.03
             },
             {
               "d": "2025-08-26",
-              "v": 156.68
+              "v": 166.96
             },
             {
               "d": "2025-08-29",
-              "v": 152.22
+              "v": 162.5
             },
             {
-              "d": "2025-09-03",
-              "v": 149.72
+              "d": "2025-09-02",
+              "v": 157.1
+            },
+            {
+              "d": "2025-09-04",
+              "v": 152.26
             },
             {
               "d": "2025-11-19",
-              "v": 144.64
+              "v": 147.19
+            },
+            {
+              "d": "2026-01-22",
+              "v": 149.21
             },
             {
               "d": "2026-03-03",
-              "v": 141.65
+              "v": 144.44
             },
             {
               "d": "2026-05-18",
-              "v": 137.56
+              "v": 140.35
             },
             {
               "d": "2026-06-29",
-              "v": 133.61
+              "v": 136.4
             }
           ],
           "trades": [
-            {
-              "t": "SHL.DE",
-              "in": "2025-02-27",
-              "out": "2025-02-27",
-              "why": "stop",
-              "sh": 3,
-              "entry": 53.59,
-              "exit": 53.11,
-              "pnl": -3.44,
-              "ret_pct": -2.14,
-              "days": 1
-            },
-            {
-              "t": "SHL.DE",
-              "in": "2025-03-04",
-              "out": "2025-03-04",
-              "why": "stop",
-              "sh": 3,
-              "entry": 53.65,
-              "exit": 52.96,
-              "pnl": -4.09,
-              "ret_pct": -2.54,
-              "days": 1
-            },
             {
               "t": "DTE.DE",
               "in": "2025-03-24",
@@ -1085,11 +1033,11 @@
               "in": "2025-03-28",
               "out": "2025-03-31",
               "why": "stop",
-              "sh": 20,
+              "sh": 21,
               "entry": 7.15,
               "exit": 6.89,
-              "pnl": -7.08,
-              "ret_pct": -4.95,
+              "pnl": -7.33,
+              "ret_pct": -4.89,
               "days": 2
             },
             {
@@ -1097,11 +1045,11 @@
               "in": "2025-04-02",
               "out": "2025-04-03",
               "why": "stop",
-              "sh": 8,
+              "sh": 9,
               "entry": 19.81,
               "exit": 19.48,
-              "pnl": -4.65,
-              "ret_pct": -2.94,
+              "pnl": -4.99,
+              "ret_pct": -2.8,
               "days": 2
             },
             {
@@ -1141,27 +1089,39 @@
               "days": 2
             },
             {
-              "t": "DTE.DE",
-              "in": "2025-06-11",
+              "t": "DBK.DE",
+              "in": "2025-06-05",
               "out": "2025-06-11",
-              "why": "stop",
-              "sh": 5,
-              "entry": 32.93,
-              "exit": 32.23,
-              "pnl": -5.5,
-              "ret_pct": -3.34,
-              "days": 1
+              "why": "time",
+              "sh": 6,
+              "entry": 24.01,
+              "exit": 24.68,
+              "pnl": 2.0,
+              "ret_pct": 1.39,
+              "days": 5
             },
             {
               "t": "EOAN.DE",
               "in": "2025-06-16",
               "out": "2025-06-16",
               "why": "stop",
-              "sh": 10,
+              "sh": 11,
               "entry": 15.48,
               "exit": 15.23,
-              "pnl": -4.5,
-              "ret_pct": -2.9,
+              "pnl": -4.75,
+              "ret_pct": -2.79,
+              "days": 1
+            },
+            {
+              "t": "CON.DE",
+              "in": "2025-06-19",
+              "out": "2025-06-19",
+              "why": "stop",
+              "sh": 3,
+              "entry": 56.46,
+              "exit": 55.83,
+              "pnl": -3.91,
+              "ret_pct": -2.31,
               "days": 1
             },
             {
@@ -1189,15 +1149,27 @@
               "days": 1
             },
             {
+              "t": "DBK.DE",
+              "in": "2025-09-02",
+              "out": "2025-09-02",
+              "why": "stop",
+              "sh": 5,
+              "entry": 30.27,
+              "exit": 29.59,
+              "pnl": -5.4,
+              "ret_pct": -3.57,
+              "days": 1
+            },
+            {
               "t": "LHA.DE",
-              "in": "2025-09-03",
-              "out": "2025-09-03",
+              "in": "2025-09-04",
+              "out": "2025-09-04",
               "why": "stop",
               "sh": 19,
-              "entry": 7.6,
-              "exit": 7.58,
-              "pnl": -2.5,
-              "ret_pct": -1.73,
+              "entry": 7.68,
+              "exit": 7.53,
+              "pnl": -4.84,
+              "ret_pct": -3.32,
               "days": 1
             },
             {
@@ -1213,15 +1185,27 @@
               "days": 2
             },
             {
-              "t": "BAS.DE",
+              "t": "FNTN.DE",
+              "in": "2026-01-20",
+              "out": "2026-01-22",
+              "why": "target",
+              "sh": 5,
+              "entry": 28.57,
+              "exit": 29.37,
+              "pnl": 2.02,
+              "ret_pct": 1.42,
+              "days": 3
+            },
+            {
+              "t": "EVK.DE",
               "in": "2026-03-03",
               "out": "2026-03-03",
               "why": "stop",
-              "sh": 3,
-              "entry": 46.35,
-              "exit": 46.02,
-              "pnl": -2.99,
-              "ret_pct": -2.15,
+              "sh": 10,
+              "entry": 14.2,
+              "exit": 13.93,
+              "pnl": -4.77,
+              "ret_pct": -3.36,
               "days": 1
             },
             {
@@ -1249,132 +1233,120 @@
               "days": 5
             }
           ],
-          "win_rate": 5.9,
-          "avg_win_pct": 2.48,
-          "avg_loss_pct": -2.96,
-          "profit_factor": 0.05,
-          "expectancy_pct": -2.64,
-          "total_return_pct": -33.19,
-          "final_equity": 133.61,
-          "max_dd_pct": 33.19,
-          "sharpe": -6.45,
-          "avg_hold_days": 2.29,
-          "trades_per_year": 12.8,
+          "win_rate": 16.7,
+          "avg_win_pct": 1.76,
+          "avg_loss_pct": -3.18,
+          "profit_factor": 0.11,
+          "expectancy_pct": -2.36,
+          "total_return_pct": -31.8,
+          "final_equity": 136.4,
+          "max_dd_pct": 31.8,
+          "sharpe": -4.57,
+          "avg_hold_days": 2.56,
+          "trades_per_year": 14.2,
           "diag": {
             "blocked_regime": 31,
-            "skipped_size": 76,
-            "skipped_cost": 192
+            "skipped_size": 74,
+            "skipped_cost": 182
           },
           "train_summary": {
-            "trades_n": 15,
-            "win_rate": 6.7,
-            "total_return_pct": -29.17,
-            "profit_factor": 0.06,
-            "sharpe": -6.39,
-            "max_dd_pct": 29.17,
-            "expectancy_pct": -2.59
+            "trades_n": 16,
+            "win_rate": 18.8,
+            "total_return_pct": -27.78,
+            "profit_factor": 0.12,
+            "sharpe": -4.54,
+            "max_dd_pct": 27.78,
+            "expectancy_pct": -2.28
           },
           "test_summary": {
-            "trades_n": 15,
-            "win_rate": 20.0,
-            "total_return_pct": -16.22,
-            "profit_factor": 0.36,
-            "sharpe": -2.54,
+            "trades_n": 16,
+            "win_rate": 25.0,
+            "total_return_pct": -14.56,
+            "profit_factor": 0.43,
+            "sharpe": -2.01,
             "max_dd_pct": 18.55,
-            "expectancy_pct": -1.31
+            "expectancy_pct": -1.08
           }
         },
         "breakout": {
-          "trades_n": 15,
+          "trades_n": 18,
           "start_equity": 200.0,
           "cur": "EUR",
           "equity": [
             {
-              "d": "2025-02-27",
-              "v": 197.33
-            },
-            {
-              "d": "2025-03-04",
-              "v": 193.22
-            },
-            {
               "d": "2025-03-07",
-              "v": 187.97
+              "v": 194.75
             },
             {
               "d": "2025-03-24",
-              "v": 184.49
+              "v": 191.27
             },
             {
               "d": "2025-03-28",
-              "v": 187.53
+              "v": 194.7
             },
             {
               "d": "2025-04-04",
-              "v": 182.36
+              "v": 188.73
+            },
+            {
+              "d": "2025-04-25",
+              "v": 185.61
             },
             {
               "d": "2025-05-07",
-              "v": 177.34
+              "v": 180.59
             },
             {
               "d": "2025-05-23",
-              "v": 170.45
+              "v": 175.2
             },
             {
               "d": "2025-05-27",
-              "v": 165.93
+              "v": 170.68
             },
             {
-              "d": "2025-06-05",
-              "v": 160.85
-            },
-            {
-              "d": "2025-06-12",
-              "v": 155.5
+              "d": "2025-06-10",
+              "v": 171.37
             },
             {
               "d": "2025-06-17",
-              "v": 150.34
+              "v": 166.21
+            },
+            {
+              "d": "2025-06-24",
+              "v": 160.59
             },
             {
               "d": "2025-07-02",
-              "v": 145.58
+              "v": 155.83
             },
             {
-              "d": "2025-07-14",
-              "v": 138.74
+              "d": "2025-07-10",
+              "v": 150.59
+            },
+            {
+              "d": "2025-07-16",
+              "v": 146.48
+            },
+            {
+              "d": "2025-07-28",
+              "v": 141.46
+            },
+            {
+              "d": "2025-08-20",
+              "v": 144.06
             },
             {
               "d": "2025-11-04",
-              "v": 134.39
+              "v": 139.71
+            },
+            {
+              "d": "2026-01-13",
+              "v": 135.86
             }
           ],
           "trades": [
-            {
-              "t": "BMW.DE",
-              "in": "2025-02-27",
-              "out": "2025-02-27",
-              "why": "stop",
-              "sh": 2,
-              "entry": 84.86,
-              "exit": 84.53,
-              "pnl": -2.67,
-              "ret_pct": -1.57,
-              "days": 1
-            },
-            {
-              "t": "DBK.DE",
-              "in": "2025-03-04",
-              "out": "2025-03-04",
-              "why": "stop",
-              "sh": 9,
-              "entry": 20.6,
-              "exit": 20.37,
-              "pnl": -4.11,
-              "ret_pct": -2.22,
-              "days": 1
-            },
             {
               "t": "FRE.DE",
               "in": "2025-03-06",
@@ -1404,11 +1376,11 @@
               "in": "2025-03-27",
               "out": "2025-03-28",
               "why": "target",
-              "sh": 13,
+              "sh": 14,
               "entry": 13.36,
               "exit": 13.75,
-              "pnl": 3.04,
-              "ret_pct": 1.75,
+              "pnl": 3.43,
+              "ret_pct": 1.83,
               "days": 2
             },
             {
@@ -1416,12 +1388,24 @@
               "in": "2025-04-02",
               "out": "2025-04-04",
               "why": "stop",
-              "sh": 4,
+              "sh": 5,
               "entry": 33.48,
               "exit": 32.69,
-              "pnl": -5.17,
-              "ret_pct": -3.86,
+              "pnl": -5.96,
+              "ret_pct": -3.56,
               "days": 3
+            },
+            {
+              "t": "EOAN.DE",
+              "in": "2025-04-17",
+              "out": "2025-04-25",
+              "why": "time",
+              "sh": 9,
+              "entry": 15.14,
+              "exit": 15.01,
+              "pnl": -3.13,
+              "ret_pct": -2.3,
+              "days": 5
             },
             {
               "t": "FNTN.DE",
@@ -1436,16 +1420,16 @@
               "days": 3
             },
             {
-              "t": "DBK.DE",
-              "in": "2025-05-22",
+              "t": "CON.DE",
+              "in": "2025-05-21",
               "out": "2025-05-23",
               "why": "stop",
-              "sh": 6,
-              "entry": 25.43,
-              "exit": 24.61,
-              "pnl": -6.89,
-              "ret_pct": -4.52,
-              "days": 2
+              "sh": 3,
+              "entry": 58.29,
+              "exit": 57.16,
+              "pnl": -5.39,
+              "ret_pct": -3.08,
+              "days": 3
             },
             {
               "t": "EOAN.DE",
@@ -1461,27 +1445,15 @@
             },
             {
               "t": "LHA.DE",
-              "in": "2025-06-05",
-              "out": "2025-06-05",
-              "why": "stop",
-              "sh": 22,
-              "entry": 7.28,
-              "exit": 7.14,
-              "pnl": -5.08,
-              "ret_pct": -3.17,
-              "days": 1
-            },
-            {
-              "t": "LHA.DE",
-              "in": "2025-06-11",
-              "out": "2025-06-12",
-              "why": "stop",
-              "sh": 21,
-              "entry": 7.35,
-              "exit": 7.19,
-              "pnl": -5.36,
-              "ret_pct": -3.47,
-              "days": 2
+              "in": "2025-06-04",
+              "out": "2025-06-10",
+              "why": "time",
+              "sh": 19,
+              "entry": 7.21,
+              "exit": 7.35,
+              "pnl": 0.69,
+              "ret_pct": 0.5,
+              "days": 5
             },
             {
               "t": "CBK.DE",
@@ -1496,6 +1468,18 @@
               "days": 1
             },
             {
+              "t": "SDF.DE",
+              "in": "2025-06-19",
+              "out": "2025-06-24",
+              "why": "stop",
+              "sh": 8,
+              "entry": 16.83,
+              "exit": 16.37,
+              "pnl": -5.63,
+              "ret_pct": -4.18,
+              "days": 4
+            },
+            {
               "t": "EOAN.DE",
               "in": "2025-07-02",
               "out": "2025-07-02",
@@ -1508,16 +1492,52 @@
               "days": 1
             },
             {
-              "t": "LHA.DE",
-              "in": "2025-07-11",
-              "out": "2025-07-14",
+              "t": "CBK.DE",
+              "in": "2025-07-10",
+              "out": "2025-07-10",
               "why": "stop",
-              "sh": 19,
-              "entry": 7.45,
-              "exit": 7.19,
-              "pnl": -6.84,
-              "ret_pct": -4.83,
+              "sh": 5,
+              "entry": 29.67,
+              "exit": 29.02,
+              "pnl": -5.24,
+              "ret_pct": -3.53,
+              "days": 1
+            },
+            {
+              "t": "TKA.DE",
+              "in": "2025-07-14",
+              "out": "2025-07-16",
+              "why": "stop",
+              "sh": 17,
+              "entry": 8.23,
+              "exit": 8.11,
+              "pnl": -4.12,
+              "ret_pct": -2.94,
+              "days": 3
+            },
+            {
+              "t": "BAS.DE",
+              "in": "2025-07-25",
+              "out": "2025-07-28",
+              "why": "stop",
+              "sh": 3,
+              "entry": 45.5,
+              "exit": 44.49,
+              "pnl": -5.02,
+              "ret_pct": -3.68,
               "days": 2
+            },
+            {
+              "t": "FRE.DE",
+              "in": "2025-08-14",
+              "out": "2025-08-20",
+              "why": "target",
+              "sh": 3,
+              "entry": 45.58,
+              "exit": 47.11,
+              "pnl": 2.6,
+              "ret_pct": 1.9,
+              "days": 5
             },
             {
               "t": "LHA.DE",
@@ -1530,52 +1550,64 @@
               "pnl": -4.35,
               "ret_pct": -3.22,
               "days": 1
+            },
+            {
+              "t": "EOAN.DE",
+              "in": "2026-01-09",
+              "out": "2026-01-13",
+              "why": "stop",
+              "sh": 8,
+              "entry": 16.86,
+              "exit": 16.63,
+              "pnl": -3.85,
+              "ret_pct": -2.86,
+              "days": 3
             }
           ],
-          "win_rate": 6.7,
-          "avg_win_pct": 1.75,
-          "avg_loss_pct": -3.27,
-          "profit_factor": 0.04,
-          "expectancy_pct": -2.93,
-          "total_return_pct": -32.81,
-          "final_equity": 134.39,
-          "max_dd_pct": 32.81,
-          "sharpe": -8.56,
-          "avg_hold_days": 1.87,
-          "trades_per_year": 21.9,
+          "win_rate": 16.7,
+          "avg_win_pct": 1.41,
+          "avg_loss_pct": -3.22,
+          "profit_factor": 0.09,
+          "expectancy_pct": -2.44,
+          "total_return_pct": -32.07,
+          "final_equity": 135.86,
+          "max_dd_pct": 32.07,
+          "sharpe": -5.76,
+          "avg_hold_days": 2.78,
+          "trades_per_year": 21.0,
           "diag": {
             "blocked_regime": 28,
-            "skipped_size": 167,
-            "skipped_cost": 477
+            "skipped_size": 147,
+            "skipped_cost": 435
           },
           "train_summary": {
-            "trades_n": 15,
-            "win_rate": 6.7,
-            "total_return_pct": -32.81,
-            "profit_factor": 0.04,
-            "sharpe": -8.56,
-            "max_dd_pct": 32.81,
-            "expectancy_pct": -2.93
+            "trades_n": 18,
+            "win_rate": 16.7,
+            "total_return_pct": -32.07,
+            "profit_factor": 0.09,
+            "sharpe": -5.76,
+            "max_dd_pct": 32.07,
+            "expectancy_pct": -2.44
           },
           "test_summary": {
-            "trades_n": 21,
-            "win_rate": 28.6,
-            "total_return_pct": -28.5,
-            "profit_factor": 0.17,
-            "sharpe": -5.23,
-            "max_dd_pct": 28.5,
-            "expectancy_pct": -1.84
+            "trades_n": 22,
+            "win_rate": 27.3,
+            "total_return_pct": -29.31,
+            "profit_factor": 0.16,
+            "sharpe": -5.18,
+            "max_dd_pct": 29.31,
+            "expectancy_pct": -1.81
           }
         }
       }
     },
     "IN": {
-      "benchmark_pct": 7.42,
-      "benchmark_test_pct": 0.42,
-      "split_date": "2026-04-23",
+      "benchmark_pct": 5.14,
+      "benchmark_test_pct": 1.43,
+      "split_date": "2026-04-30",
       "strategies": {
         "baseline": {
-          "trades_n": 52,
+          "trades_n": 53,
           "start_equity": 20000.0,
           "cur": "INR",
           "equity": [
@@ -1786,21 +1818,13 @@
             {
               "d": "2026-11-26",
               "v": 14701.85
+            },
+            {
+              "d": "2026-12-03",
+              "v": 14417.09
             }
           ],
           "trades": [
-            {
-              "t": "ITC.NS",
-              "in": "2025-09-10",
-              "out": "2025-09-16",
-              "why": "time",
-              "sh": 39,
-              "entry": 411.41,
-              "exit": 412.69,
-              "pnl": -6.4,
-              "ret_pct": -0.04,
-              "days": 5
-            },
             {
               "t": "RELIANCE.NS",
               "in": "2025-09-18",
@@ -2148,21 +2172,33 @@
               "pnl": -239.62,
               "ret_pct": -4.36,
               "days": 3
+            },
+            {
+              "t": "TCS.NS",
+              "in": "2026-11-30",
+              "out": "2026-12-03",
+              "why": "stop",
+              "sh": 3,
+              "entry": 2584.48,
+              "exit": 2498.61,
+              "pnl": -284.76,
+              "ret_pct": -3.67,
+              "days": 4
             }
           ],
-          "win_rate": 36.5,
+          "win_rate": 35.8,
           "avg_win_pct": 1.41,
-          "avg_loss_pct": -1.92,
-          "profit_factor": 0.42,
-          "expectancy_pct": -0.7,
-          "total_return_pct": -26.49,
-          "final_equity": 14701.85,
-          "max_dd_pct": 28.55,
-          "sharpe": -2.08,
-          "avg_hold_days": 3.4,
-          "trades_per_year": 32.6,
+          "avg_loss_pct": -1.97,
+          "profit_factor": 0.4,
+          "expectancy_pct": -0.76,
+          "total_return_pct": -27.91,
+          "final_equity": 14417.09,
+          "max_dd_pct": 29.94,
+          "sharpe": -2.19,
+          "avg_hold_days": 3.42,
+          "trades_per_year": 32.8,
           "diag": {
-            "blocked_regime": 2924,
+            "blocked_regime": 2880,
             "skipped_size": 0,
             "skipped_cost": 0
           },
@@ -2176,17 +2212,17 @@
             "expectancy_pct": -0.5
           },
           "test_summary": {
-            "trades_n": 3,
+            "trades_n": 4,
             "win_rate": 0.0,
-            "total_return_pct": -6.05,
+            "total_return_pct": -7.95,
             "profit_factor": 0.0,
-            "sharpe": -23.16,
-            "max_dd_pct": 6.05,
-            "expectancy_pct": -3.97
+            "sharpe": -32.51,
+            "max_dd_pct": 7.95,
+            "expectancy_pct": -3.89
           }
         },
         "momentum": {
-          "trades_n": 48,
+          "trades_n": 49,
           "start_equity": 20000.0,
           "cur": "INR",
           "equity": [
@@ -2379,23 +2415,15 @@
               "v": 18506.01
             },
             {
-              "d": "2026-11-27",
-              "v": 18527.31
+              "d": "2026-11-30",
+              "v": 18127.36
+            },
+            {
+              "d": "2026-12-04",
+              "v": 18059.32
             }
           ],
           "trades": [
-            {
-              "t": "M&M.NS",
-              "in": "2025-09-02",
-              "out": "2025-09-02",
-              "why": "stop",
-              "sh": 3,
-              "entry": 3328.32,
-              "exit": 3230.59,
-              "pnl": -328.14,
-              "ret_pct": -3.29,
-              "days": 1
-            },
             {
               "t": "ASHOKLEY.NS",
               "in": "2025-09-05",
@@ -2735,29 +2763,41 @@
             {
               "t": "BPCL.NS",
               "in": "2026-11-26",
-              "out": "2026-11-27",
-              "why": "time",
+              "out": "2026-11-30",
+              "why": "stop",
               "sh": 59,
               "entry": 306.81,
-              "exit": 308.24,
-              "pnl": 21.31,
-              "ret_pct": 0.12,
-              "days": 2
+              "exit": 301.46,
+              "pnl": -378.65,
+              "ret_pct": -2.09,
+              "days": 3
+            },
+            {
+              "t": "M&M.NS",
+              "in": "2026-12-02",
+              "out": "2026-12-04",
+              "why": "time",
+              "sh": 5,
+              "entry": 3383.38,
+              "exit": 3381.61,
+              "pnl": -68.03,
+              "ret_pct": -0.4,
+              "days": 3
             }
           ],
-          "win_rate": 39.6,
-          "avg_win_pct": 3.12,
-          "avg_loss_pct": -2.77,
-          "profit_factor": 0.84,
-          "expectancy_pct": -0.44,
-          "total_return_pct": -7.36,
-          "final_equity": 18527.31,
+          "win_rate": 36.7,
+          "avg_win_pct": 3.29,
+          "avg_loss_pct": -2.68,
+          "profit_factor": 0.8,
+          "expectancy_pct": -0.49,
+          "total_return_pct": -9.7,
+          "final_equity": 18059.32,
           "max_dd_pct": 13.79,
-          "sharpe": -0.33,
-          "avg_hold_days": 3.83,
-          "trades_per_year": 30.0,
+          "sharpe": -0.46,
+          "avg_hold_days": 3.84,
+          "trades_per_year": 30.3,
           "diag": {
-            "blocked_regime": 1342,
+            "blocked_regime": 1324,
             "skipped_size": 0,
             "skipped_cost": 0
           },
@@ -2771,17 +2811,17 @@
             "expectancy_pct": -0.38
           },
           "test_summary": {
-            "trades_n": 3,
-            "win_rate": 33.3,
-            "total_return_pct": -1.43,
-            "profit_factor": 0.07,
-            "sharpe": -1.97,
-            "max_dd_pct": 1.54,
-            "expectancy_pct": -1.38
+            "trades_n": 4,
+            "win_rate": 0.0,
+            "total_return_pct": -3.87,
+            "profit_factor": 0.0,
+            "sharpe": -4.34,
+            "max_dd_pct": 3.87,
+            "expectancy_pct": -1.69
           }
         },
         "meanrev": {
-          "trades_n": 37,
+          "trades_n": 38,
           "start_equity": 20000.0,
           "cur": "INR",
           "equity": [
@@ -2932,21 +2972,13 @@
             {
               "d": "2026-11-26",
               "v": 22302.86
+            },
+            {
+              "d": "2026-12-04",
+              "v": 21939.52
             }
           ],
           "trades": [
-            {
-              "t": "TECHM.NS",
-              "in": "2025-07-10",
-              "out": "2025-07-11",
-              "why": "stop",
-              "sh": 25,
-              "entry": 808.21,
-              "exit": 789.21,
-              "pnl": -545.65,
-              "ret_pct": -2.7,
-              "days": 2
-            },
             {
               "t": "WIPRO.NS",
               "in": "2025-07-16",
@@ -3294,21 +3326,33 @@
               "pnl": 389.85,
               "ret_pct": 3.29,
               "days": 3
+            },
+            {
+              "t": "JSWSTEEL.NS",
+              "in": "2026-11-30",
+              "out": "2026-12-04",
+              "why": "time",
+              "sh": 12,
+              "entry": 1327.93,
+              "exit": 1302.3,
+              "pnl": -363.34,
+              "ret_pct": -2.28,
+              "days": 5
             }
           ],
-          "win_rate": 48.6,
+          "win_rate": 47.4,
           "avg_win_pct": 3.05,
-          "avg_loss_pct": -2.06,
-          "profit_factor": 1.35,
-          "expectancy_pct": 0.43,
-          "total_return_pct": 11.51,
-          "final_equity": 22302.86,
+          "avg_loss_pct": -2.07,
+          "profit_factor": 1.28,
+          "expectancy_pct": 0.36,
+          "total_return_pct": 9.7,
+          "final_equity": 21939.52,
           "max_dd_pct": 4.75,
-          "sharpe": 0.68,
-          "avg_hold_days": 3.73,
-          "trades_per_year": 23.9,
+          "sharpe": 0.58,
+          "avg_hold_days": 3.76,
+          "trades_per_year": 24.2,
           "diag": {
-            "blocked_regime": 189,
+            "blocked_regime": 184,
             "skipped_size": 0,
             "skipped_cost": 0
           },
@@ -3322,17 +3366,17 @@
             "expectancy_pct": 0.45
           },
           "test_summary": {
-            "trades_n": 2,
-            "win_rate": 50.0,
-            "total_return_pct": -0.49,
-            "profit_factor": 0.78,
-            "sharpe": -0.22,
+            "trades_n": 3,
+            "win_rate": 33.3,
+            "total_return_pct": -2.15,
+            "profit_factor": 0.45,
+            "sharpe": -1.13,
             "max_dd_pct": 2.22,
-            "expectancy_pct": 0.08
+            "expectancy_pct": -0.71
           }
         },
         "breakout": {
-          "trades_n": 48,
+          "trades_n": 49,
           "start_equity": 20000.0,
           "cur": "INR",
           "equity": [
@@ -3527,21 +3571,13 @@
             {
               "d": "2026-11-27",
               "v": 15502.33
+            },
+            {
+              "d": "2026-12-01",
+              "v": 15148.34
             }
           ],
           "trades": [
-            {
-              "t": "M&M.NS",
-              "in": "2025-09-08",
-              "out": "2025-09-12",
-              "why": "time",
-              "sh": 3,
-              "entry": 3564.86,
-              "exit": 3586.31,
-              "pnl": 26.91,
-              "ret_pct": 0.25,
-              "days": 5
-            },
             {
               "t": "BAJFINANCE.NS",
               "in": "2025-09-16",
@@ -3889,21 +3925,33 @@
               "pnl": -254.53,
               "ret_pct": -3.58,
               "days": 4
+            },
+            {
+              "t": "TECHM.NS",
+              "in": "2026-12-01",
+              "out": "2026-12-01",
+              "why": "stop",
+              "sh": 12,
+              "entry": 951.45,
+              "exit": 925.28,
+              "pnl": -354.0,
+              "ret_pct": -3.1,
+              "days": 1
             }
           ],
-          "win_rate": 35.4,
+          "win_rate": 34.7,
           "avg_win_pct": 2.35,
-          "avg_loss_pct": -2.48,
-          "profit_factor": 0.52,
-          "expectancy_pct": -0.77,
-          "total_return_pct": -22.49,
-          "final_equity": 15502.33,
-          "max_dd_pct": 23.32,
-          "sharpe": -1.53,
-          "avg_hold_days": 3.35,
-          "trades_per_year": 30.0,
+          "avg_loss_pct": -2.5,
+          "profit_factor": 0.5,
+          "expectancy_pct": -0.82,
+          "total_return_pct": -24.26,
+          "final_equity": 15148.34,
+          "max_dd_pct": 25.07,
+          "sharpe": -1.65,
+          "avg_hold_days": 3.31,
+          "trades_per_year": 30.4,
           "diag": {
-            "blocked_regime": 243,
+            "blocked_regime": 240,
             "skipped_size": 0,
             "skipped_cost": 0
           },
@@ -3917,13 +3965,13 @@
             "expectancy_pct": -0.64
           },
           "test_summary": {
-            "trades_n": 3,
+            "trades_n": 4,
             "win_rate": 0.0,
-            "total_return_pct": -4.99,
+            "total_return_pct": -7.2,
             "profit_factor": 0.0,
-            "sharpe": -12.36,
-            "max_dd_pct": 4.99,
-            "expectancy_pct": -2.78
+            "sharpe": -14.77,
+            "max_dd_pct": 7.2,
+            "expectancy_pct": -2.86
           }
         }
       }
