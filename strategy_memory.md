@@ -277,3 +277,10 @@
 - ALV.DE: STOP after 1 session(s); stated P(win) 32.7%, move -1.23%
 - SIE.DE: TARGET after 1 session(s); stated P(win) 37.1%, move 2.31%
 - Running record: 162 resolved | stated 35.9% vs actual 42.0% | Brier 0.2496 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-08 - 4 probe(s) resolved
+- ALV.DE: EXPIRED after 5 session(s); stated P(win) 34.5%, move 0.88%
+- CBK.DE: STOP after 4 session(s); stated P(win) 35.6%, move -4.65%
+- MUV2.DE: STOP after 1 session(s); stated P(win) 34.6%, move -0.93%
+- CBK.DE: STOP after 1 session(s); stated P(win) 35.9%, move -1.4%
+- Running record: 166 resolved | stated 35.9% vs actual 41.0% | Brier 0.2465 | Under-confident: outcomes beat the stated odds.
