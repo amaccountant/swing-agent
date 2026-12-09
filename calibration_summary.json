@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-08 06:44 CET",
-  "resolved": 166,
+  "updated": "2026-12-09 03:02 CET",
+  "resolved": 167,
   "min_for_verdict": 20,
   "paper_equity": 2000.0,
   "paper_peak": 2000.0,
-  "brier": 0.2465,
-  "brier_reference": 0.2418,
-  "skill": -0.019,
+  "brier": 0.2457,
+  "brier_reference": 0.2414,
+  "skill": -0.018,
   "mean_stated": 0.359,
-  "actual_hit_rate": 0.41,
-  "overconfidence_pp": -5.1,
+  "actual_hit_rate": 0.407,
+  "overconfidence_pp": -4.9,
   "buckets": [
     {
       "range": "20-40%",
-      "n": 155,
+      "n": 156,
       "stated": 0.355,
-      "actual": 0.387
+      "actual": 0.385
     },
     {
       "range": "40-60%",
@@ -26,5 +26,5 @@
   ],
   "paper_trades": 0,
   "paper_pnl_eur": 0,
-  "verdict": "Under-confident: outcomes beat the stated odds."
+  "verdict": "Stated odds roughly match outcomes but add no skill over a naive guess."
 }

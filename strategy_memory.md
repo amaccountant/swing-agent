@@ -284,3 +284,7 @@
 - MUV2.DE: STOP after 1 session(s); stated P(win) 34.6%, move -0.93%
 - CBK.DE: STOP after 1 session(s); stated P(win) 35.9%, move -1.4%
 - Running record: 166 resolved | stated 35.9% vs actual 41.0% | Brier 0.2465 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-09 - 1 probe(s) resolved
+- ALV.DE: EXPIRED after 5 session(s); stated P(win) 34.0%, move 0.58%
+- Running record: 167 resolved | stated 35.9% vs actual 40.7% | Brier 0.2457 | Stated odds roughly match outcomes but add no skill over a naive guess.
