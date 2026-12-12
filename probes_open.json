@@ -23,17 +23,6 @@
       "would_trade": false
     },
     {
-      "signal_bar": "2026-12-07",
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "engine": "v4.1",
-      "p_win": 0.3672,
-      "target": 274.49,
-      "stop": 257.45,
-      "shares": 2,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-08",
       "ticker": "MUV2.DE",
       "name": "Munich Re",
@@ -53,17 +42,6 @@
       "target": 32.22,
       "stop": 29.72,
       "shares": 18,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-08",
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "engine": "v4.1",
-      "p_win": 0.3599,
-      "target": 274.44,
-      "stop": 257.39,
-      "shares": 2,
       "would_trade": false
     },
     {
@@ -89,28 +67,6 @@
       "would_trade": false
     },
     {
-      "signal_bar": "2026-12-09",
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "engine": "v4.1",
-      "p_win": 0.3369,
-      "target": 57.39,
-      "stop": 53.23,
-      "shares": 13,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-10",
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "engine": "v4.1",
-      "p_win": 0.346,
-      "target": 601.31,
-      "stop": 577.07,
-      "shares": 1,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-10",
       "ticker": "CBK.DE",
       "name": "Commerzbank",
@@ -119,28 +75,6 @@
       "target": 33.03,
       "stop": 30.55,
       "shares": 19,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-10",
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "engine": "v4.1",
-      "p_win": 0.3437,
-      "target": 473.08,
-      "stop": 455.75,
-      "shares": 2,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-10",
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "engine": "v4.1",
-      "p_win": 0.3375,
-      "target": 56.31,
-      "stop": 52.23,
-      "shares": 13,
       "would_trade": false
     }
   ]

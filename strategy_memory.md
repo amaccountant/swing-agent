@@ -296,3 +296,12 @@
 - ALV.DE: STOP after 2 session(s); stated P(win) 32.9%, move -1.93%
 - ALV.DE: STOP after 1 session(s); stated P(win) 32.3%, move -1.02%
 - Running record: 172 resolved | stated 35.8% vs actual 39.5% | Brier 0.242 | Stated odds roughly match outcomes but add no skill over a naive guess.
+
+## 2026-12-12 - 6 probe(s) resolved
+- SIE.DE: STOP after 4 session(s); stated P(win) 36.7%, move -3.99%
+- SIE.DE: STOP after 3 session(s); stated P(win) 36.0%, move -3.69%
+- BAYN.DE: STOP after 2 session(s); stated P(win) 33.7%, move -3.15%
+- MUV2.DE: STOP after 1 session(s); stated P(win) 34.6%, move -1.02%
+- ALV.DE: STOP after 1 session(s); stated P(win) 34.4%, move 0.0%
+- BAYN.DE: STOP after 1 session(s); stated P(win) 33.8%, move -1.3%
+- Running record: 178 resolved | stated 35.8% vs actual 38.2% | Brier 0.2379 | Stated odds roughly match outcomes but add no skill over a naive guess.
