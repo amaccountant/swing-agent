@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-11 09:35 CET",
-  "resolved": 167,
+  "updated": "2026-12-12 09:22 CET",
+  "resolved": 172,
   "min_for_verdict": 20,
   "paper_equity": 2000.0,
   "paper_peak": 2000.0,
-  "brier": 0.2457,
-  "brier_reference": 0.2414,
-  "skill": -0.018,
-  "mean_stated": 0.359,
-  "actual_hit_rate": 0.407,
-  "overconfidence_pp": -4.9,
+  "brier": 0.242,
+  "brier_reference": 0.239,
+  "skill": -0.012,
+  "mean_stated": 0.358,
+  "actual_hit_rate": 0.395,
+  "overconfidence_pp": -3.7,
   "buckets": [
     {
       "range": "20-40%",
-      "n": 156,
-      "stated": 0.355,
-      "actual": 0.385
+      "n": 161,
+      "stated": 0.354,
+      "actual": 0.373
     },
     {
       "range": "40-60%",

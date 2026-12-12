@@ -288,3 +288,11 @@
 ## 2026-12-09 - 1 probe(s) resolved
 - ALV.DE: EXPIRED after 5 session(s); stated P(win) 34.0%, move 0.58%
 - Running record: 167 resolved | stated 35.9% vs actual 40.7% | Brier 0.2457 | Stated odds roughly match outcomes but add no skill over a naive guess.
+
+## 2026-12-12 - 5 probe(s) resolved
+- ALV.DE: EXPIRED after 5 session(s); stated P(win) 33.4%, move -1.28%
+- SIE.DE: EXPIRED after 5 session(s); stated P(win) 37.4%, move -0.21%
+- ALV.DE: STOP after 3 session(s); stated P(win) 33.7%, move -0.99%
+- ALV.DE: STOP after 2 session(s); stated P(win) 32.9%, move -1.93%
+- ALV.DE: STOP after 1 session(s); stated P(win) 32.3%, move -1.02%
+- Running record: 172 resolved | stated 35.8% vs actual 39.5% | Brier 0.242 | Stated odds roughly match outcomes but add no skill over a naive guess.
