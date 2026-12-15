@@ -1,13 +1,13 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15 00:43 CET",
+  "generated": "2026-12-15 04:04 CET",
   "version": "v4.1",
   "research_mode": true,
   "status": "Research mode: no validated edge. Probabilities are tracked on paper to measure calibration. Not a recommendation to trade.",
   "paper_equity": 2000.0,
   "drawdown_pct": 0.0,
   "market_ok": false,
-  "index_ret20": -5.3620647936393535,
+  "index_ret20": -4.663096622066565,
   "picks": [
     {
       "ticker": "MUV2.DE",
@@ -30,7 +30,7 @@
       "sigma_daily_pct": 1.22,
       "gap_sd_pct": 0.73,
       "intra_sd_pct": 1.12,
-      "rel_strength": 3.1,
+      "rel_strength": 2.4,
       "buy_low": 576.07,
       "buy_high": 580.11,
       "est_dayhigh": 591.63,
@@ -122,7 +122,7 @@
       "sigma_daily_pct": 1.87,
       "gap_sd_pct": 1.14,
       "intra_sd_pct": 1.86,
-      "rel_strength": -16.17,
+      "rel_strength": -16.87,
       "buy_low": 31.21,
       "buy_high": 31.43,
       "est_dayhigh": 32.64,
@@ -215,7 +215,7 @@
       "sigma_daily_pct": 1.32,
       "gap_sd_pct": 0.7,
       "intra_sd_pct": 0.97,
-      "rel_strength": 0.06,
+      "rel_strength": -0.64,
       "buy_low": 450.54,
       "buy_high": 453.71,
       "est_dayhigh": 462.37,
@@ -236,7 +236,7 @@
       "expectancy_eur": -5.87,
       "gates": {
         "market_rising": false,
-        "beats_index": true,
+        "beats_index": false,
         "volatility_in_range": true,
         "liquid": true,
         "enough_history": true,
@@ -247,6 +247,7 @@
       "gates_passed": false,
       "blocked_by": [
         "market_rising",
+        "beats_index",
         "positive_expectancy"
       ],
       "would_trade": false,
@@ -307,7 +308,7 @@
       "sigma_daily_pct": 1.92,
       "gap_sd_pct": 1.13,
       "intra_sd_pct": 2.32,
-      "rel_strength": -0.23,
+      "rel_strength": -0.93,
       "buy_low": 53.2,
       "buy_high": 53.57,
       "est_dayhigh": 55.8,
