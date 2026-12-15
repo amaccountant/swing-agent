@@ -1,61 +1,6 @@
 {
   "open": [
     {
-      "signal_bar": "2026-12-07",
-      "ticker": "CBK.DE",
-      "name": "Commerzbank",
-      "engine": "v4.1",
-      "p_win": 0.3596,
-      "target": 32.28,
-      "stop": 29.71,
-      "shares": 17,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-07",
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "engine": "v4.1",
-      "p_win": 0.3541,
-      "target": 596.92,
-      "stop": 572.56,
-      "shares": 1,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-08",
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "engine": "v4.1",
-      "p_win": 0.3556,
-      "target": 598.31,
-      "stop": 573.64,
-      "shares": 1,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-08",
-      "ticker": "CBK.DE",
-      "name": "Commerzbank",
-      "engine": "v4.1",
-      "p_win": 0.35,
-      "target": 32.22,
-      "stop": 29.72,
-      "shares": 18,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-09",
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "engine": "v4.1",
-      "p_win": 0.3441,
-      "target": 599.28,
-      "stop": 574.93,
-      "shares": 1,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-09",
       "ticker": "CBK.DE",
       "name": "Commerzbank",
@@ -75,6 +20,39 @@
       "target": 33.03,
       "stop": 30.55,
       "shares": 19,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-11",
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "engine": "v4.1",
+      "p_win": 0.3538,
+      "target": 591.63,
+      "stop": 567.49,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-11",
+      "ticker": "CBK.DE",
+      "name": "Commerzbank",
+      "engine": "v4.1",
+      "p_win": 0.3404,
+      "target": 32.64,
+      "stop": 30.17,
+      "shares": 19,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-11",
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "engine": "v4.1",
+      "p_win": 0.363,
+      "target": 462.37,
+      "stop": 444.61,
+      "shares": 2,
       "would_trade": false
     }
   ]
