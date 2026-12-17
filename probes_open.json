@@ -1,28 +1,6 @@
 {
   "open": [
     {
-      "signal_bar": "2026-12-09",
-      "ticker": "CBK.DE",
-      "name": "Commerzbank",
-      "engine": "v4.1",
-      "p_win": 0.3436,
-      "target": 32.74,
-      "stop": 30.25,
-      "shares": 19,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-10",
-      "ticker": "CBK.DE",
-      "name": "Commerzbank",
-      "engine": "v4.1",
-      "p_win": 0.341,
-      "target": 33.03,
-      "stop": 30.55,
-      "shares": 19,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-11",
       "ticker": "MUV2.DE",
       "name": "Munich Re",
@@ -89,17 +67,6 @@
       "would_trade": false
     },
     {
-      "signal_bar": "2026-12-14",
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "engine": "v4.1",
-      "p_win": 0.3562,
-      "target": 58.49,
-      "stop": 54.17,
-      "shares": 12,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-16",
       "ticker": "MUV2.DE",
       "name": "Munich Re",
@@ -130,17 +97,6 @@
       "target": 32.72,
       "stop": 30.44,
       "shares": 23,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-16",
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "engine": "v4.1",
-      "p_win": 0.3415,
-      "target": 57.58,
-      "stop": 53.54,
-      "shares": 14,
       "would_trade": false
     }
   ]

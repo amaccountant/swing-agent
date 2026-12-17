@@ -314,3 +314,10 @@
 - MUV2.DE: STOP after 3 session(s); stated P(win) 34.4%, move -2.12%
 - BAYN.DE: TARGET after 1 session(s); stated P(win) 32.6%, move 4.49%
 - Running record: 184 resolved | stated 35.7% vs actual 38.0% | Brier 0.2376 | Stated odds roughly match outcomes but add no skill over a naive guess.
+
+## 2026-12-17 - 4 probe(s) resolved
+- CBK.DE: EXPIRED after 5 session(s); stated P(win) 34.4%, move -1.07%
+- CBK.DE: EXPIRED after 5 session(s); stated P(win) 34.1%, move 2.46%
+- BAYN.DE: STOP after 3 session(s); stated P(win) 35.6%, move -2.92%
+- BAYN.DE: STOP after 1 session(s); stated P(win) 34.2%, move -2.87%
+- Running record: 188 resolved | stated 35.7% vs actual 37.2% | Brier 0.2351 | Stated odds roughly match outcomes but add no skill over a naive guess.
