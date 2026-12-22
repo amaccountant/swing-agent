@@ -328,3 +328,15 @@
 - ALV.DE: TARGET after 5 session(s); stated P(win) 36.3%, move 2.11%
 - ALV.DE: TARGET after 2 session(s); stated P(win) 35.5%, move 1.9%
 - Running record: 192 resolved | stated 35.7% vs actual 37.5% | Brier 0.2357 | Stated odds roughly match outcomes but add no skill over a naive guess.
+
+## 2026-12-22 - 9 probe(s) resolved
+- MUV2.DE: EXPIRED after 5 session(s); stated P(win) 35.5%, move 1.25%
+- CBK.DE: EXPIRED after 5 session(s); stated P(win) 34.7%, move 0.5%
+- ALV.DE: TARGET after 5 session(s); stated P(win) 36.0%, move 2.52%
+- MUV2.DE: TARGET after 4 session(s); stated P(win) 34.6%, move 2.82%
+- CBK.DE: TARGET after 4 session(s); stated P(win) 32.7%, move 3.12%
+- MUV2.DE: TARGET after 3 session(s); stated P(win) 33.9%, move 2.08%
+- ALV.DE: TARGET after 2 session(s); stated P(win) 34.8%, move 2.09%
+- CBK.DE: TARGET after 3 session(s); stated P(win) 31.5%, move 4.45%
+- ALV.DE: TARGET after 2 session(s); stated P(win) 36.3%, move 2.25%
+- Running record: 201 resolved | stated 35.7% vs actual 39.3% | Brier 0.2415 | Stated odds roughly match outcomes but add no skill over a naive guess.
