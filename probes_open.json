@@ -13,17 +13,6 @@
     },
     {
       "signal_bar": "2026-12-18",
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "engine": "v4.1",
-      "p_win": 0.3494,
-      "target": 592.28,
-      "stop": 568.01,
-      "shares": 1,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-18",
       "ticker": "BAYN.DE",
       "name": "Bayer",
       "engine": "v4.1",
@@ -31,39 +20,6 @@
       "target": 56.92,
       "stop": 52.81,
       "shares": 13,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-18",
-      "ticker": "CBK.DE",
-      "name": "Commerzbank",
-      "engine": "v4.1",
-      "p_win": 0.3062,
-      "target": 33.26,
-      "stop": 31.05,
-      "shares": 26,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-21",
-      "ticker": "MUV2.DE",
-      "name": "Munich Re",
-      "engine": "v4.1",
-      "p_win": 0.3464,
-      "target": 595.08,
-      "stop": 570.69,
-      "shares": 1,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-21",
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "engine": "v4.1",
-      "p_win": 0.3609,
-      "target": 478.16,
-      "stop": 459.45,
-      "shares": 2,
       "would_trade": false
     },
     {
@@ -78,14 +34,47 @@
       "would_trade": false
     },
     {
-      "signal_bar": "2026-12-21",
-      "ticker": "CBK.DE",
-      "name": "Commerzbank",
+      "signal_bar": "2026-12-22",
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
       "engine": "v4.1",
-      "p_win": 0.3009,
-      "target": 33.5,
-      "stop": 31.34,
-      "shares": 28,
+      "p_win": 0.3483,
+      "target": 604.18,
+      "stop": 579.86,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-22",
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "engine": "v4.1",
+      "p_win": 0.3643,
+      "target": 486.17,
+      "stop": 467.06,
+      "shares": 2,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-22",
+      "ticker": "BAYN.DE",
+      "name": "Bayer",
+      "engine": "v4.1",
+      "p_win": 0.3348,
+      "target": 58.01,
+      "stop": 53.85,
+      "shares": 13,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-22",
+      "ticker": "SIE.DE",
+      "name": "Siemens",
+      "engine": "v4.1",
+      "p_win": 0.3507,
+      "target": 269.11,
+      "stop": 253.25,
+      "shares": 3,
       "would_trade": false
     }
   ]
