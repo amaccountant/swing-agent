@@ -76,6 +76,50 @@
       "stop": 253.25,
       "shares": 3,
       "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-23",
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "engine": "v4.1",
+      "p_win": 0.3381,
+      "target": 610.3,
+      "stop": 586.47,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-23",
+      "ticker": "MTX.DE",
+      "name": "MTU Aero",
+      "engine": "v4.1",
+      "p_win": 0.4216,
+      "target": 340.75,
+      "stop": 314.96,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-23",
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "engine": "v4.1",
+      "p_win": 0.3664,
+      "target": 493.86,
+      "stop": 474.66,
+      "shares": 2,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-23",
+      "ticker": "BAYN.DE",
+      "name": "Bayer",
+      "engine": "v4.1",
+      "p_win": 0.3287,
+      "target": 58.43,
+      "stop": 54.26,
+      "shares": 14,
+      "would_trade": false
     }
   ]
 }
