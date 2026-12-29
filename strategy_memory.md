@@ -348,3 +348,7 @@
 - ALV.DE: TARGET after 2 session(s); stated P(win) 36.1%, move 1.26%
 - CBK.DE: TARGET after 2 session(s); stated P(win) 30.1%, move 3.84%
 - Running record: 206 resolved | stated 35.6% vs actual 40.8% | Brier 0.2464 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-29 - 1 probe(s) resolved
+- BAYN.DE: EXPIRED after 5 session(s); stated P(win) 34.5%, move 2.3%
+- Running record: 207 resolved | stated 35.6% vs actual 40.6% | Brier 0.2458 | Stated odds roughly match outcomes but add no skill over a naive guess.

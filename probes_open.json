@@ -1,17 +1,6 @@
 {
   "open": [
     {
-      "signal_bar": "2026-12-17",
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "engine": "v4.1",
-      "p_win": 0.3453,
-      "target": 56.65,
-      "stop": 52.57,
-      "shares": 13,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-18",
       "ticker": "BAYN.DE",
       "name": "Bayer",
@@ -119,6 +108,50 @@
       "target": 58.43,
       "stop": 54.26,
       "shares": 14,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-28",
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "engine": "v4.1",
+      "p_win": 0.3242,
+      "target": 614.49,
+      "stop": 591.41,
+      "shares": 1,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-28",
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "engine": "v4.1",
+      "p_win": 0.3579,
+      "target": 497.47,
+      "stop": 478.39,
+      "shares": 2,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-28",
+      "ticker": "BAYN.DE",
+      "name": "Bayer",
+      "engine": "v4.1",
+      "p_win": 0.3249,
+      "target": 58.55,
+      "stop": 54.39,
+      "shares": 14,
+      "would_trade": false
+    },
+    {
+      "signal_bar": "2026-12-28",
+      "ticker": "SIE.DE",
+      "name": "Siemens",
+      "engine": "v4.1",
+      "p_win": 0.3276,
+      "target": 274.61,
+      "stop": 259.01,
+      "shares": 3,
       "would_trade": false
     }
   ]

@@ -205,3 +205,4 @@ signal_bar,resolved_on,ticker,name,engine,p_win_stated,target,stop,entry,exit,ou
 2026-12-21,2026-12-23,MUV2.DE,Munich Re,v4.1,0.3464,595.08,570.69,586.0,595.08,TARGET,1,2,1.55,False,1,
 2026-12-21,2026-12-23,ALV.DE,Allianz,v4.1,0.3609,478.16,459.45,472.2,478.16,TARGET,1,2,1.26,False,2,
 2026-12-21,2026-12-23,CBK.DE,Commerzbank,v4.1,0.3009,33.5,31.34,32.26,33.5,TARGET,1,2,3.84,False,28,
+2026-12-17,2026-12-28,BAYN.DE,Bayer,v4.1,0.3453,56.65,52.57,54.7,55.96,EXPIRED,0,5,2.3,False,13,
