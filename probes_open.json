@@ -1,17 +1,6 @@
 {
   "open": [
     {
-      "signal_bar": "2026-12-18",
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "engine": "v4.1",
-      "p_win": 0.3378,
-      "target": 56.92,
-      "stop": 52.81,
-      "shares": 13,
-      "would_trade": false
-    },
-    {
       "signal_bar": "2026-12-21",
       "ticker": "BAYN.DE",
       "name": "Bayer",
@@ -31,17 +20,6 @@
       "target": 604.18,
       "stop": 579.86,
       "shares": 1,
-      "would_trade": false
-    },
-    {
-      "signal_bar": "2026-12-22",
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "engine": "v4.1",
-      "p_win": 0.3643,
-      "target": 486.17,
-      "stop": 467.06,
-      "shares": 2,
       "would_trade": false
     },
     {
