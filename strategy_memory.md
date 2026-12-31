@@ -357,3 +357,7 @@
 - BAYN.DE: EXPIRED after 5 session(s); stated P(win) 33.8%, move 2.18%
 - ALV.DE: TARGET after 3 session(s); stated P(win) 36.4%, move 1.52%
 - Running record: 209 resolved | stated 35.6% vs actual 40.7% | Brier 0.2459 | Under-confident: outcomes beat the stated odds.
+
+## 2026-12-31 - 1 probe(s) resolved
+- BAYN.DE: EXPIRED after 5 session(s); stated P(win) 33.0%, move 1.27%
+- Running record: 210 resolved | stated 35.6% vs actual 40.5% | Brier 0.2453 | Stated odds roughly match outcomes but add no skill over a naive guess.
